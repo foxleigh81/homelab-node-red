@@ -2,7 +2,9 @@
     "name": "homelab-node-red",
     "description": "My homelab node-red instance",
     "version": "0.0.1",
-    "dependencies": {},
+    "dependencies": {
+        "node-red-contrib-home-assistant-websocket": "0.77.2"
+    },
     "node-red": {
         "settings": {
             "flowFile": "flows.json",

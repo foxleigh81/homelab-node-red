@@ -3,7 +3,8 @@
     "description": "My homelab node-red instance",
     "version": "0.0.1",
     "dependencies": {
-        "node-red-contrib-home-assistant-websocket": "0.77.2"
+        "node-red-contrib-home-assistant-websocket": "0.77.2",
+        "node-red-contrib-time-range-switch": "1.2.0"
     },
     "node-red": {
         "settings": {

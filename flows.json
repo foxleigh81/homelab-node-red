@@ -2598,7 +2598,7 @@
                 "valueType": "triggerId"
             }
         ],
-        "x": 190,
+        "x": 230,
         "y": 620,
         "wires": [
             [

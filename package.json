@@ -1,0 +1,12 @@
+{
+    "name": "homelab-node-red",
+    "description": "My homelab node-red instance",
+    "version": "0.0.1",
+    "dependencies": {},
+    "node-red": {
+        "settings": {
+            "flowFile": "flows.json",
+            "credentialsFile": "flows_cred.json"
+        }
+    }
+}

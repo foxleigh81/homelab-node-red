@@ -1,0 +1,2684 @@
+[
+    {
+        "id": "1d9b9e8b15545ed9",
+        "type": "tab",
+        "label": "Traffic Monitor",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "e26c8fd68bd4b23a",
+        "type": "tab",
+        "label": "Office",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "bb7418003def6951",
+        "type": "tab",
+        "label": "Server Room",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "3cb31a1b4ffd4699",
+        "type": "tab",
+        "label": "Time based events",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "f5e378d207b23b4d",
+        "type": "tab",
+        "label": "Global",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "e1bf017c2c765c13",
+        "type": "subflow",
+        "name": "Motion Sensor Switch",
+        "info": "A simple script to sense motion and \nrun some light related automations per room.\n\n## Set a room\n\nRooms are set via `msg.topic`",
+        "category": "",
+        "in": [
+            {
+                "x": 80,
+                "y": 180,
+                "wires": [
+                    {
+                        "id": "dcb89e6fe9c514ba"
+                    }
+                ]
+            }
+        ],
+        "out": [],
+        "env": [],
+        "meta": {},
+        "color": "#3FADB5",
+        "icon": "font-awesome/fa-male",
+        "status": {
+            "x": 1160,
+            "y": 280,
+            "wires": [
+                {
+                    "id": "53032e61dab0e623",
+                    "port": 0
+                },
+                {
+                    "id": "fa9a8e793e25bfa1",
+                    "port": 0
+                }
+            ]
+        }
+    },
+    {
+        "id": "dfca8c6d6d5b85e7",
+        "type": "subflow",
+        "name": "Report Group error",
+        "info": "A super-simple flow that catches\nany error thrown within a group\nand returns it to the debug and notifies\nAlex's phone",
+        "category": "",
+        "in": [],
+        "out": [],
+        "env": [],
+        "meta": {},
+        "color": "#FFAAAA",
+        "icon": "node-red/alert.svg",
+        "status": {
+            "x": 500,
+            "y": 80,
+            "wires": [
+                {
+                    "id": "6d33af581eb64a5a",
+                    "port": 0
+                }
+            ]
+        }
+    },
+    {
+        "id": "ddfb2b6b7f6524b3",
+        "type": "group",
+        "z": "e26c8fd68bd4b23a",
+        "name": "Automatic Office AC Control",
+        "style": {
+            "stroke": "#bfdbef",
+            "fill": "#bfdbef",
+            "fill-opacity": "0.37",
+            "label": true,
+            "color": "#000000"
+        },
+        "nodes": [
+            "32146654b63ef8c8",
+            "783ec96d44755894",
+            "0f746b83b5cc7a83",
+            "ab6f656fc681e086",
+            "84d35aa0aa5cf2e6",
+            "d2749bf1e44ddb7c",
+            "260461dc8cd1a3f7",
+            "23ca38b65ee00285",
+            "039bd9f4e95db0a9",
+            "28b02da2462dd789",
+            "3f4f8aa111c9b44c",
+            "e174a806a537bc97",
+            "d02866f26e296234",
+            "e8bf9045b7c204c9",
+            "b8780a3681ab3259",
+            "4ee9da8fba31d355",
+            "9e5fee9d00ec4d8f",
+            "350c4648b23a13cd",
+            "8b68c4d0d682edee"
+        ],
+        "x": 74,
+        "y": 699,
+        "w": 1592,
+        "h": 362
+    },
+    {
+        "id": "83e4877fddac3655",
+        "type": "group",
+        "z": "e26c8fd68bd4b23a",
+        "name": "Office Light Controls",
+        "style": {
+            "label": true,
+            "color": "#000000",
+            "fill": "#ffffff"
+        },
+        "nodes": [
+            "08312d1d33a1beec",
+            "2056dd8ef0faa2ed",
+            "ba2aa05501bf12dc",
+            "d2f1b1c90c360c83",
+            "abe64fe0ea29bd54",
+            "0e25c21380089666",
+            "8d4d5bd544385075",
+            "685a4fa11b6d5a20",
+            "8456ae97825de7f5",
+            "783597e08b88712b",
+            "b6d0bc09e500c624",
+            "211b277b5a857303",
+            "d491377f6a1a3da6",
+            "74f3dd193d66425a",
+            "38fc3c13a502bf0c",
+            "64d33a55c0cd08fe",
+            "1d782d59b5e26283",
+            "19298b8c25bb3d52",
+            "e503cedd7a0b68ef"
+        ],
+        "x": 74,
+        "y": 79,
+        "w": 912,
+        "h": 582
+    },
+    {
+        "id": "90003ed435789b3e",
+        "type": "group",
+        "z": "1d9b9e8b15545ed9",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "39fd47821ebb515d",
+            "c03c59895660c81d",
+            "bea653552406badb",
+            "ac1e7c93354651b3",
+            "5e22d539cc76c1b2",
+            "184e7336b4b48511",
+            "35eba52f6dbc20c8",
+            "9d5134e5ac35a206",
+            "7c75a38b84ce52f6"
+        ],
+        "x": 254,
+        "y": 359,
+        "w": 1212,
+        "h": 322
+    },
+    {
+        "id": "6b18e5e5772d8b72",
+        "type": "group",
+        "z": "f5e378d207b23b4d",
+        "name": "Create DND webserver page",
+        "style": {
+            "fill": "#ffffff",
+            "label": true
+        },
+        "nodes": [
+            "5454e09fe12b1522",
+            "0f4fefce834c6b6a",
+            "fca935a60e2eb6bd",
+            "c5ca8a9bf5c8fe38",
+            "34c5a7635e934193",
+            "aae1ead9a88e9d02"
+        ],
+        "x": 94,
+        "y": 139,
+        "w": 1012,
+        "h": 182
+    },
+    {
+        "id": "74f3dd193d66425a",
+        "type": "junction",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "x": 580,
+        "y": 280,
+        "wires": [
+            [
+                "08312d1d33a1beec",
+                "2056dd8ef0faa2ed"
+            ]
+        ]
+    },
+    {
+        "id": "38fc3c13a502bf0c",
+        "type": "junction",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "x": 580,
+        "y": 340,
+        "wires": [
+            [
+                "2056dd8ef0faa2ed"
+            ]
+        ]
+    },
+    {
+        "id": "64d33a55c0cd08fe",
+        "type": "junction",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "x": 580,
+        "y": 200,
+        "wires": [
+            [
+                "08312d1d33a1beec"
+            ]
+        ]
+    },
+    {
+        "id": "b8780a3681ab3259",
+        "type": "junction",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "x": 920,
+        "y": 920,
+        "wires": [
+            [
+                "e8bf9045b7c204c9"
+            ]
+        ]
+    },
+    {
+        "id": "e8bf9045b7c204c9",
+        "type": "junction",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "x": 1140,
+        "y": 920,
+        "wires": [
+            [
+                "23ca38b65ee00285"
+            ]
+        ]
+    },
+    {
+        "id": "17a6cbe88eb93207",
+        "type": "junction",
+        "z": "bb7418003def6951",
+        "x": 300,
+        "y": 280,
+        "wires": [
+            [
+                "493981d841358523",
+                "6acbd128b2b6e42f",
+                "2f89cd4490497de4",
+                "b30c88100fd1a63a"
+            ]
+        ]
+    },
+    {
+        "id": "0d2a9308e95363c0",
+        "type": "junction",
+        "z": "bb7418003def6951",
+        "x": 860,
+        "y": 280,
+        "wires": [
+            [
+                "b3d57faaa924dee8"
+            ]
+        ]
+    },
+    {
+        "id": "fc52964b5cfbfb38",
+        "type": "mqtt-broker",
+        "name": "MQTT",
+        "broker": "10.56.1.30",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "4c4ce479fea3ca12",
+        "type": "influxdb",
+        "hostname": "10.56.1.20",
+        "port": 8086,
+        "protocol": "http",
+        "database": "database",
+        "name": "Influx",
+        "usetls": false,
+        "tls": "",
+        "influxdbVersion": "2.0",
+        "url": "http://10.56.1.20:8086",
+        "timeout": 10,
+        "rejectUnauthorized": true
+    },
+    {
+        "id": "687c1d62e6a236d7",
+        "type": "server",
+        "name": "Home Assistant",
+        "version": 5,
+        "addon": false,
+        "rejectUnauthorizedCerts": false,
+        "ha_boolean": "y|yes|true|on|home|open",
+        "connectionDelay": true,
+        "cacheJson": true,
+        "heartbeat": true,
+        "heartbeatInterval": "30",
+        "areaSelector": "friendlyName",
+        "deviceSelector": "friendlyName",
+        "entitySelector": "friendlyName",
+        "statusSeparator": "at: ",
+        "statusYear": "hidden",
+        "statusMonth": "short",
+        "statusDay": "numeric",
+        "statusHourCycle": "h23",
+        "statusTimeFormat": "h:m",
+        "enableGlobalContextStore": true
+    },
+    {
+        "id": "47442aea382a5edd",
+        "type": "trigger",
+        "z": "e1bf017c2c765c13",
+        "name": "",
+        "op1": "on",
+        "op2": "off",
+        "op1type": "str",
+        "op2type": "str",
+        "duration": "2",
+        "extend": true,
+        "overrideDelay": true,
+        "units": "min",
+        "reset": "",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 370,
+        "y": 180,
+        "wires": [
+            [
+                "e37318bab49c6e9d"
+            ]
+        ]
+    },
+    {
+        "id": "e37318bab49c6e9d",
+        "type": "switch",
+        "z": "e1bf017c2c765c13",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "on",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "off",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 530,
+        "y": 180,
+        "wires": [
+            [
+                "ed9543be9674d4c9"
+            ],
+            [
+                "fa9a8e793e25bfa1"
+            ]
+        ]
+    },
+    {
+        "id": "dcb89e6fe9c514ba",
+        "type": "function",
+        "z": "e1bf017c2c765c13",
+        "name": "Get room",
+        "func": "let room = msg.topic.match(/binary_sensor\\.motion_sensor_(.+)_occupancy/)\nmsg.room = room[1];\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 200,
+        "y": 180,
+        "wires": [
+            [
+                "47442aea382a5edd"
+            ]
+        ]
+    },
+    {
+        "id": "53032e61dab0e623",
+        "type": "api-call-service",
+        "z": "e1bf017c2c765c13",
+        "d": true,
+        "name": "Turn on lights",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "light.turn_on",
+        "floorId": [],
+        "areaId": [
+            "{{room}}"
+        ],
+        "deviceId": [],
+        "entityId": [],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": false,
+        "domain": "light",
+        "service": "turn_on",
+        "x": 900,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fa9a8e793e25bfa1",
+        "type": "api-call-service",
+        "z": "e1bf017c2c765c13",
+        "d": true,
+        "name": "Turn off lights",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "light.turn_off",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": false,
+        "domain": "light",
+        "service": "turn_off",
+        "x": 820,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ed9543be9674d4c9",
+        "type": "api-current-state",
+        "z": "e1bf017c2c765c13",
+        "d": true,
+        "name": "Is it dark?",
+        "server": "687c1d62e6a236d7",
+        "version": 3,
+        "outputs": 2,
+        "halt_if": "20",
+        "halt_if_type": "num",
+        "halt_if_compare": "lte",
+        "entity_id": "sensor.motion_sensor_{{room}}_illuminance_lux",
+        "state_type": "str",
+        "blockInputOverrides": false,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entity"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 700,
+        "y": 80,
+        "wires": [
+            [
+                "53032e61dab0e623"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "09f3c124cb756e28",
+        "type": "debug",
+        "z": "dfca8c6d6d5b85e7",
+        "name": "Post to console",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 390,
+        "y": 120,
+        "wires": [],
+        "icon": "node-red/alert.svg"
+    },
+    {
+        "id": "aad0b9bb6afd9789",
+        "type": "catch",
+        "z": "dfca8c6d6d5b85e7",
+        "name": "",
+        "scope": "group",
+        "uncaught": false,
+        "x": 210,
+        "y": 120,
+        "wires": [
+            [
+                "09f3c124cb756e28",
+                "6d33af581eb64a5a"
+            ]
+        ]
+    },
+    {
+        "id": "6d33af581eb64a5a",
+        "type": "api-call-service",
+        "z": "dfca8c6d6d5b85e7",
+        "name": "Notify Alex",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": true,
+        "action": "notify.mobile_app_mr_f",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [],
+        "labelId": [],
+        "data": "{\"message\": $.payload }",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": false,
+        "domain": "notify",
+        "service": "mobile_app_mr_f",
+        "x": 370,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "39fd47821ebb515d",
+        "type": "mqtt in",
+        "z": "1d9b9e8b15545ed9",
+        "g": "90003ed435789b3e",
+        "name": "",
+        "topic": "frigate/front_door/car/snapshot",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "fc52964b5cfbfb38",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 410,
+        "y": 440,
+        "wires": [
+            [
+                "bea653552406badb"
+            ]
+        ]
+    },
+    {
+        "id": "c03c59895660c81d",
+        "type": "influxdb out",
+        "z": "1d9b9e8b15545ed9",
+        "g": "90003ed435789b3e",
+        "influxdb": "4c4ce479fea3ca12",
+        "name": "",
+        "measurement": "traffic",
+        "precision": "s",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "s",
+        "retentionPolicyV18Flux": "",
+        "org": "foxnet",
+        "bucket": "my_bucket",
+        "x": 1350,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "bea653552406badb",
+        "type": "change",
+        "z": "1d9b9e8b15545ed9",
+        "g": "90003ed435789b3e",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"count\":1}",
+                "tot": "json"
+            },
+            {
+                "t": "set",
+                "p": "tags",
+                "pt": "msg",
+                "to": "{\t  \"camera\": $split(topic,\"|\")[0],\t  \"label\":  $split(topic,\"|\")[1]\t}",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 700,
+        "y": 440,
+        "wires": [
+            [
+                "c03c59895660c81d",
+                "ac1e7c93354651b3"
+            ]
+        ]
+    },
+    {
+        "id": "ac1e7c93354651b3",
+        "type": "batch",
+        "z": "1d9b9e8b15545ed9",
+        "g": "90003ed435789b3e",
+        "name": "",
+        "mode": "interval",
+        "count": 10,
+        "overlap": 0,
+        "interval": "60",
+        "allowEmptySequence": false,
+        "honourParts": false,
+        "topics": [],
+        "x": 880,
+        "y": 620,
+        "wires": [
+            [
+                "5e22d539cc76c1b2"
+            ]
+        ]
+    },
+    {
+        "id": "5e22d539cc76c1b2",
+        "type": "join",
+        "z": "1d9b9e8b15545ed9",
+        "g": "90003ed435789b3e",
+        "name": "reducer",
+        "mode": "reduce",
+        "build": "object",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "useparts": false,
+        "accumulate": true,
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "$A + ($number(payload.count))",
+        "reduceInit": "0",
+        "reduceInitType": "num",
+        "reduceFixup": "{ \"count\": $A }",
+        "x": 1100,
+        "y": 620,
+        "wires": [
+            [
+                "184e7336b4b48511"
+            ]
+        ]
+    },
+    {
+        "id": "184e7336b4b48511",
+        "type": "debug",
+        "z": "1d9b9e8b15545ed9",
+        "g": "90003ed435789b3e",
+        "name": "Reduce",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1340,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "35eba52f6dbc20c8",
+        "type": "comment",
+        "z": "1d9b9e8b15545ed9",
+        "g": "90003ed435789b3e",
+        "name": "Time series",
+        "info": "As we are using a time-series database \nwith a lot of control over the output, \nwe don't need to send batched counts.\n\nGrafana will handle that for us.",
+        "x": 890,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "9d5134e5ac35a206",
+        "type": "comment",
+        "z": "1d9b9e8b15545ed9",
+        "g": "90003ed435789b3e",
+        "name": "Batched messages",
+        "info": "If we were just plotting per \nminute (for example), we could\nbatch the results into 60 second\nintervals and use a reducer to\nupdat the `count` value to display\nhow many cars were counted in that period\n",
+        "x": 910,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "7c75a38b84ce52f6",
+        "type": "subflow:dfca8c6d6d5b85e7",
+        "z": "1d9b9e8b15545ed9",
+        "g": "90003ed435789b3e",
+        "name": "",
+        "x": 370,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "e503cedd7a0b68ef",
+        "type": "api-call-service",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Turn off all lights",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "light.turn_off",
+        "floorId": [],
+        "areaId": [
+            "office"
+        ],
+        "deviceId": [],
+        "entityId": [],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "light",
+        "service": "turn_off",
+        "x": 840,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "19298b8c25bb3d52",
+        "type": "ha-device",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Office Wall Button Double Press",
+        "server": "687c1d62e6a236d7",
+        "version": 1,
+        "exposeAsEntityConfig": "",
+        "inputs": 0,
+        "deviceType": "trigger",
+        "device": "2bd162419a7d2575815317177de99144",
+        "event": {
+            "platform": "device",
+            "device_id": "2bd162419a7d2575815317177de99144",
+            "domain": "homekit_controller",
+            "type": "button1",
+            "subtype": "double_press",
+            "metadata": {}
+        },
+        "capabilities": [],
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 230,
+        "y": 560,
+        "wires": [
+            [
+                "e503cedd7a0b68ef"
+            ]
+        ]
+    },
+    {
+        "id": "d2749bf1e44ddb7c",
+        "type": "time-range-switch",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Is it night time?",
+        "lat": "",
+        "lon": "",
+        "startTime": "20:00",
+        "endTime": "dawn",
+        "startOffset": 0,
+        "endOffset": 0,
+        "x": 1260,
+        "y": 740,
+        "wires": [
+            [
+                "260461dc8cd1a3f7"
+            ],
+            [
+                "3f4f8aa111c9b44c"
+            ]
+        ]
+    },
+    {
+        "id": "260461dc8cd1a3f7",
+        "type": "api-call-service",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Turn on AC",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "climate.set_hvac_mode",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [
+            "6c74f3bece8d4ee99bc577ede3b25aa1"
+        ],
+        "entityId": [],
+        "labelId": [],
+        "data": "{   \"hvac_mode\": \"cool\" }",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "climate",
+        "service": "set_hvac_mode",
+        "x": 1510,
+        "y": 760,
+        "wires": [
+            [
+                "039bd9f4e95db0a9"
+            ]
+        ]
+    },
+    {
+        "id": "23ca38b65ee00285",
+        "type": "api-call-service",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Turn off AC",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "climate.turn_off",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [
+            "6c74f3bece8d4ee99bc577ede3b25aa1"
+        ],
+        "entityId": [],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "climate",
+        "service": "turn_off",
+        "x": 1510,
+        "y": 980,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "08312d1d33a1beec",
+        "type": "api-call-service",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Toggle Left light",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "light.toggle",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [
+            "087a02848c7fd5f8a02fd77a4a0cd5ce"
+        ],
+        "entityId": [],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "light",
+        "service": "toggle",
+        "x": 840,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2056dd8ef0faa2ed",
+        "type": "api-call-service",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Toggle Right light",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "light.toggle",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [
+            "da8c80d2a288afe07cd0ed3b0ab777f7"
+        ],
+        "entityId": [],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "light",
+        "service": "toggle",
+        "x": 850,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ba2aa05501bf12dc",
+        "type": "ha-device",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Bed Switch Button 1",
+        "server": "687c1d62e6a236d7",
+        "version": 1,
+        "exposeAsEntityConfig": "",
+        "inputs": 0,
+        "deviceType": "trigger",
+        "device": "f25205c612c956e87486d3191d7f35f9",
+        "event": {
+            "platform": "device",
+            "domain": "mqtt",
+            "device_id": "f25205c612c956e87486d3191d7f35f9",
+            "type": "action",
+            "subtype": "1_single",
+            "metadata": {}
+        },
+        "capabilities": [],
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 190,
+        "y": 120,
+        "wires": [
+            [
+                "74f3dd193d66425a"
+            ]
+        ]
+    },
+    {
+        "id": "d2f1b1c90c360c83",
+        "type": "ha-device",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Bed Switch Button 2",
+        "server": "687c1d62e6a236d7",
+        "version": 1,
+        "exposeAsEntityConfig": "",
+        "inputs": 0,
+        "deviceType": "trigger",
+        "device": "f25205c612c956e87486d3191d7f35f9",
+        "event": {
+            "platform": "device",
+            "domain": "mqtt",
+            "device_id": "f25205c612c956e87486d3191d7f35f9",
+            "type": "action",
+            "subtype": "2_single",
+            "metadata": {}
+        },
+        "capabilities": [],
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 190,
+        "y": 160,
+        "wires": [
+            [
+                "8d4d5bd544385075"
+            ]
+        ]
+    },
+    {
+        "id": "abe64fe0ea29bd54",
+        "type": "ha-device",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Bed Switch Button 3",
+        "server": "687c1d62e6a236d7",
+        "version": 1,
+        "exposeAsEntityConfig": "",
+        "inputs": 0,
+        "deviceType": "trigger",
+        "device": "f25205c612c956e87486d3191d7f35f9",
+        "event": {
+            "platform": "device",
+            "domain": "mqtt",
+            "device_id": "f25205c612c956e87486d3191d7f35f9",
+            "type": "action",
+            "subtype": "3_single",
+            "metadata": {}
+        },
+        "capabilities": [],
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 190,
+        "y": 200,
+        "wires": [
+            [
+                "64d33a55c0cd08fe"
+            ]
+        ]
+    },
+    {
+        "id": "0e25c21380089666",
+        "type": "ha-device",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Bed Switch Button 4",
+        "server": "687c1d62e6a236d7",
+        "version": 1,
+        "exposeAsEntityConfig": "",
+        "inputs": 0,
+        "deviceType": "trigger",
+        "device": "f25205c612c956e87486d3191d7f35f9",
+        "event": {
+            "platform": "device",
+            "domain": "mqtt",
+            "device_id": "f25205c612c956e87486d3191d7f35f9",
+            "type": "action",
+            "subtype": "4_single",
+            "metadata": {}
+        },
+        "capabilities": [],
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 190,
+        "y": 240,
+        "wires": [
+            [
+                "38fc3c13a502bf0c"
+            ]
+        ]
+    },
+    {
+        "id": "8d4d5bd544385075",
+        "type": "api-call-service",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Toggle Bedside Lamp",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "light.toggle",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "light.bedside_lamp"
+        ],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "light",
+        "service": "toggle",
+        "x": 860,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "685a4fa11b6d5a20",
+        "type": "ha-device",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Chair Switch Button 1",
+        "server": "687c1d62e6a236d7",
+        "version": 1,
+        "exposeAsEntityConfig": "",
+        "inputs": 0,
+        "deviceType": "trigger",
+        "device": "4ee6f7ee9a872523ba4b36700306af66",
+        "event": {
+            "platform": "device",
+            "domain": "mqtt",
+            "device_id": "4ee6f7ee9a872523ba4b36700306af66",
+            "type": "action",
+            "subtype": "1_single",
+            "metadata": {}
+        },
+        "capabilities": [],
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 200,
+        "y": 320,
+        "wires": [
+            [
+                "74f3dd193d66425a"
+            ]
+        ]
+    },
+    {
+        "id": "8456ae97825de7f5",
+        "type": "ha-device",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Chair Switch Button 2",
+        "server": "687c1d62e6a236d7",
+        "version": 1,
+        "exposeAsEntityConfig": "",
+        "inputs": 0,
+        "deviceType": "trigger",
+        "device": "4ee6f7ee9a872523ba4b36700306af66",
+        "event": {
+            "platform": "device",
+            "domain": "mqtt",
+            "device_id": "4ee6f7ee9a872523ba4b36700306af66",
+            "type": "action",
+            "subtype": "2_single",
+            "metadata": {}
+        },
+        "capabilities": [],
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 200,
+        "y": 360,
+        "wires": [
+            [
+                "211b277b5a857303"
+            ]
+        ]
+    },
+    {
+        "id": "783597e08b88712b",
+        "type": "ha-device",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Chair Switch Button 3",
+        "server": "687c1d62e6a236d7",
+        "version": 1,
+        "exposeAsEntityConfig": "",
+        "inputs": 0,
+        "deviceType": "trigger",
+        "device": "4ee6f7ee9a872523ba4b36700306af66",
+        "event": {
+            "platform": "device",
+            "domain": "mqtt",
+            "device_id": "4ee6f7ee9a872523ba4b36700306af66",
+            "type": "action",
+            "subtype": "single",
+            "metadata": {}
+        },
+        "capabilities": [],
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 200,
+        "y": 400,
+        "wires": [
+            [
+                "64d33a55c0cd08fe"
+            ]
+        ]
+    },
+    {
+        "id": "b6d0bc09e500c624",
+        "type": "ha-device",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Chair Switch Button 4",
+        "server": "687c1d62e6a236d7",
+        "version": 1,
+        "exposeAsEntityConfig": "",
+        "inputs": 0,
+        "deviceType": "trigger",
+        "device": "4ee6f7ee9a872523ba4b36700306af66",
+        "event": {
+            "platform": "device",
+            "domain": "mqtt",
+            "device_id": "4ee6f7ee9a872523ba4b36700306af66",
+            "type": "action",
+            "subtype": "4_single",
+            "metadata": {}
+        },
+        "capabilities": [],
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 200,
+        "y": 440,
+        "wires": [
+            [
+                "38fc3c13a502bf0c"
+            ]
+        ]
+    },
+    {
+        "id": "211b277b5a857303",
+        "type": "debug",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Currently Unused",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 850,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "d491377f6a1a3da6",
+        "type": "ha-device",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Office Wall Button Single Press",
+        "server": "687c1d62e6a236d7",
+        "version": 1,
+        "exposeAsEntityConfig": "",
+        "inputs": 0,
+        "deviceType": "trigger",
+        "device": "2bd162419a7d2575815317177de99144",
+        "event": {
+            "platform": "device",
+            "device_id": "2bd162419a7d2575815317177de99144",
+            "domain": "homekit_controller",
+            "type": "button1",
+            "subtype": "single_press",
+            "metadata": {}
+        },
+        "capabilities": [],
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 230,
+        "y": 520,
+        "wires": [
+            [
+                "74f3dd193d66425a"
+            ]
+        ]
+    },
+    {
+        "id": "32146654b63ef8c8",
+        "type": "api-current-state",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Is it warm in the office",
+        "server": "687c1d62e6a236d7",
+        "version": 3,
+        "outputs": 2,
+        "halt_if": "19",
+        "halt_if_type": "num",
+        "halt_if_compare": "gte",
+        "entity_id": "sensor.daikinap93291_inside_temperature",
+        "state_type": "str",
+        "blockInputOverrides": true,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entity"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 1040,
+        "y": 760,
+        "wires": [
+            [
+                "d2749bf1e44ddb7c"
+            ],
+            [
+                "3f4f8aa111c9b44c"
+            ]
+        ]
+    },
+    {
+        "id": "039bd9f4e95db0a9",
+        "type": "api-call-service",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Set to 18°C",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "climate.set_temperature",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "climate.daikinap93291"
+        ],
+        "labelId": [],
+        "data": "{\"temperature\":18}",
+        "dataType": "json",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "climate",
+        "service": "set_temperature",
+        "x": 1510,
+        "y": 820,
+        "wires": [
+            [
+                "28b02da2462dd789"
+            ]
+        ]
+    },
+    {
+        "id": "28b02da2462dd789",
+        "type": "api-call-service",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Enable Boost Mode",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "climate.set_preset_mode",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "climate.daikinap93291"
+        ],
+        "labelId": [],
+        "data": "{ \"preset_mode\": \"boost\" }",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "climate",
+        "service": "set_preset_mode",
+        "x": 1540,
+        "y": 880,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "783ec96d44755894",
+        "type": "api-current-state",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Monitor office temperature?",
+        "server": "687c1d62e6a236d7",
+        "version": 3,
+        "outputs": 2,
+        "halt_if": "on",
+        "halt_if_type": "str",
+        "halt_if_compare": "is",
+        "entity_id": "input_boolean.monitor_office_temp",
+        "state_type": "str",
+        "blockInputOverrides": true,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entity"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 740,
+        "y": 800,
+        "wires": [
+            [
+                "32146654b63ef8c8"
+            ],
+            [
+                "3f4f8aa111c9b44c"
+            ]
+        ]
+    },
+    {
+        "id": "0f746b83b5cc7a83",
+        "type": "inject",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Toggle Temp Check",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 210,
+        "y": 960,
+        "wires": [
+            [
+                "ab6f656fc681e086"
+            ]
+        ],
+        "icon": "font-awesome/fa-power-off"
+    },
+    {
+        "id": "ab6f656fc681e086",
+        "type": "api-call-service",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Toggle temp check",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "input_boolean.toggle",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "input_boolean.monitor_office_temp"
+        ],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "input_boolean",
+        "service": "toggle",
+        "x": 430,
+        "y": 960,
+        "wires": [
+            [
+                "84d35aa0aa5cf2e6"
+            ]
+        ]
+    },
+    {
+        "id": "84d35aa0aa5cf2e6",
+        "type": "api-current-state",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Return state",
+        "server": "687c1d62e6a236d7",
+        "version": 3,
+        "outputs": 1,
+        "halt_if": "",
+        "halt_if_type": "str",
+        "halt_if_compare": "is",
+        "entity_id": "input_boolean.monitor_office_temp",
+        "state_type": "str",
+        "blockInputOverrides": true,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entity"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 630,
+        "y": 960,
+        "wires": [
+            [
+                "783ec96d44755894"
+            ]
+        ]
+    },
+    {
+        "id": "3f4f8aa111c9b44c",
+        "type": "debug",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Do Nothing",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1510,
+        "y": 940,
+        "wires": [],
+        "icon": "node-red-contrib-home-assistant-websocket/ha-wait-until.svg"
+    },
+    {
+        "id": "e174a806a537bc97",
+        "type": "api-current-state",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Alex is home",
+        "server": "687c1d62e6a236d7",
+        "version": 3,
+        "outputs": 2,
+        "halt_if": "home",
+        "halt_if_type": "str",
+        "halt_if_compare": "is",
+        "entity_id": "person.alex_foxleigh",
+        "state_type": "str",
+        "blockInputOverrides": true,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entity"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 410,
+        "y": 900,
+        "wires": [
+            [
+                "783ec96d44755894"
+            ],
+            [
+                "b8780a3681ab3259"
+            ]
+        ]
+    },
+    {
+        "id": "d02866f26e296234",
+        "type": "comment",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Turn AC off if I'm not home",
+        "info": "",
+        "x": 1030,
+        "y": 920,
+        "wires": []
+    },
+    {
+        "id": "1d782d59b5e26283",
+        "type": "subflow:dfca8c6d6d5b85e7",
+        "z": "e26c8fd68bd4b23a",
+        "g": "83e4877fddac3655",
+        "name": "Report Group Error",
+        "x": 190,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "4ee9da8fba31d355",
+        "type": "subflow:dfca8c6d6d5b85e7",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Report Group Error",
+        "x": 210,
+        "y": 1020,
+        "wires": []
+    },
+    {
+        "id": "9e5fee9d00ec4d8f",
+        "type": "link in",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Every 10 minutes",
+        "links": [
+            "067b70d474c0aeef"
+        ],
+        "x": 200,
+        "y": 900,
+        "wires": [
+            [
+                "e174a806a537bc97"
+            ]
+        ],
+        "l": true
+    },
+    {
+        "id": "350c4648b23a13cd",
+        "type": "link in",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Time check",
+        "links": [
+            "c7d265ebc4af1a7b"
+        ],
+        "x": 1250,
+        "y": 1000,
+        "wires": [
+            [
+                "23ca38b65ee00285"
+            ]
+        ],
+        "l": true
+    },
+    {
+        "id": "8b68c4d0d682edee",
+        "type": "inject",
+        "z": "e26c8fd68bd4b23a",
+        "g": "ddfb2b6b7f6524b3",
+        "name": "Do it now!",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 180,
+        "y": 860,
+        "wires": [
+            [
+                "e174a806a537bc97"
+            ]
+        ]
+    },
+    {
+        "id": "b4408f80ae9b682f",
+        "type": "link in",
+        "z": "e26c8fd68bd4b23a",
+        "name": "Coffee cut-off",
+        "links": [
+            "5fcbbdc7c9501138"
+        ],
+        "x": 1150,
+        "y": 100,
+        "wires": [
+            [
+                "b096f08c5409c150"
+            ]
+        ],
+        "l": true
+    },
+    {
+        "id": "b096f08c5409c150",
+        "type": "api-call-service",
+        "z": "e26c8fd68bd4b23a",
+        "name": "Turn off coffee warmer",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "switch.turn_off",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "switch.desk_coffee_warmer"
+        ],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "switch",
+        "service": "turn_off",
+        "x": 1380,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "493981d841358523",
+        "type": "exec",
+        "z": "bb7418003def6951",
+        "command": "ping -c 3 10.56.1.10",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Ping Fennec",
+        "x": 450,
+        "y": 160,
+        "wires": [
+            [],
+            [],
+            [
+                "2aa31bcc256862b1"
+            ]
+        ]
+    },
+    {
+        "id": "a977e78eee0fc164",
+        "type": "link in",
+        "z": "bb7418003def6951",
+        "name": "Every 10 Minutes",
+        "links": [
+            "9a0355ca8cc8e2eb"
+        ],
+        "x": 180,
+        "y": 240,
+        "wires": [
+            [
+                "17a6cbe88eb93207"
+            ]
+        ],
+        "l": true
+    },
+    {
+        "id": "6acbd128b2b6e42f",
+        "type": "exec",
+        "z": "bb7418003def6951",
+        "command": "ping -c 3 10.56.1.30",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Ping Arctic",
+        "x": 450,
+        "y": 240,
+        "wires": [
+            [],
+            [],
+            [
+                "0e0fe1688efe13af"
+            ]
+        ]
+    },
+    {
+        "id": "2e0cf1cd42a416e1",
+        "type": "inject",
+        "z": "bb7418003def6951",
+        "name": "Check now",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 190,
+        "y": 320,
+        "wires": [
+            [
+                "17a6cbe88eb93207"
+            ]
+        ]
+    },
+    {
+        "id": "2f89cd4490497de4",
+        "type": "exec",
+        "z": "bb7418003def6951",
+        "command": "ping -c 3 10.56.1.40",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Ping Red",
+        "x": 440,
+        "y": 320,
+        "wires": [
+            [],
+            [],
+            [
+                "f1d9fc12d68a5edd"
+            ]
+        ]
+    },
+    {
+        "id": "f1d9fc12d68a5edd",
+        "type": "change",
+        "z": "bb7418003def6951",
+        "name": "Add server name",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload.name",
+                "pt": "msg",
+                "to": "Red",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 670,
+        "y": 320,
+        "wires": [
+            [
+                "0d2a9308e95363c0"
+            ]
+        ]
+    },
+    {
+        "id": "b3d57faaa924dee8",
+        "type": "switch",
+        "z": "bb7418003def6951",
+        "name": "Ping failed?",
+        "property": "payload.code",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "1",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 970,
+        "y": 280,
+        "wires": [
+            [
+                "89aa85f103f7d0b3"
+            ]
+        ]
+    },
+    {
+        "id": "0e0fe1688efe13af",
+        "type": "change",
+        "z": "bb7418003def6951",
+        "name": "Add server name",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload.name",
+                "pt": "msg",
+                "to": "Arctic",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 670,
+        "y": 240,
+        "wires": [
+            [
+                "0d2a9308e95363c0"
+            ]
+        ]
+    },
+    {
+        "id": "2aa31bcc256862b1",
+        "type": "change",
+        "z": "bb7418003def6951",
+        "name": "Add server name",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload.name",
+                "pt": "msg",
+                "to": "Fennec",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 670,
+        "y": 160,
+        "wires": [
+            [
+                "0d2a9308e95363c0"
+            ]
+        ]
+    },
+    {
+        "id": "bc244df64a59a66d",
+        "type": "api-call-service",
+        "z": "bb7418003def6951",
+        "name": "Notify Alex",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": true,
+        "action": "notify.mobile_app_mr_f",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [],
+        "labelId": [],
+        "data": "$.payload",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": false,
+        "domain": "notify",
+        "service": "mobile_app_mr_f",
+        "x": 1410,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "89aa85f103f7d0b3",
+        "type": "template",
+        "z": "bb7418003def6951",
+        "name": "Format Notification",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "json",
+        "syntax": "mustache",
+        "template": "{\n   \"data\" : {\n        \"title\": \"Ping failed\",\n        \"message\": \"Server {{payload.name}} Is not responding\",\n        \"data\": {\n            \"push\": {\n                \"interruption-level\": \"time-sensitive\"\n            }\n        }\n   }\n}",
+        "output": "json",
+        "x": 1190,
+        "y": 280,
+        "wires": [
+            [
+                "bc244df64a59a66d"
+            ]
+        ]
+    },
+    {
+        "id": "b30c88100fd1a63a",
+        "type": "exec",
+        "z": "bb7418003def6951",
+        "command": "ping -c 3 10.56.1.40",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Ping Swift",
+        "x": 440,
+        "y": 400,
+        "wires": [
+            [],
+            [],
+            [
+                "dd6268ef5d5880c0"
+            ]
+        ]
+    },
+    {
+        "id": "dd6268ef5d5880c0",
+        "type": "change",
+        "z": "bb7418003def6951",
+        "name": "Add server name",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload.name",
+                "pt": "msg",
+                "to": "Swift",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 670,
+        "y": 400,
+        "wires": [
+            [
+                "0d2a9308e95363c0"
+            ]
+        ]
+    },
+    {
+        "id": "7218b55c498e0539",
+        "type": "inject",
+        "z": "3cb31a1b4ffd4699",
+        "name": "Every 10 minutes",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "600",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 190,
+        "y": 120,
+        "wires": [
+            [
+                "067b70d474c0aeef",
+                "9a0355ca8cc8e2eb"
+            ]
+        ]
+    },
+    {
+        "id": "067b70d474c0aeef",
+        "type": "link out",
+        "z": "3cb31a1b4ffd4699",
+        "name": "Check Office AC",
+        "mode": "link",
+        "links": [
+            "9e5fee9d00ec4d8f"
+        ],
+        "x": 450,
+        "y": 80,
+        "wires": [],
+        "l": true
+    },
+    {
+        "id": "9a0355ca8cc8e2eb",
+        "type": "link out",
+        "z": "3cb31a1b4ffd4699",
+        "name": "Ping",
+        "mode": "link",
+        "links": [
+            "a977e78eee0fc164"
+        ],
+        "x": 410,
+        "y": 160,
+        "wires": [],
+        "l": true
+    },
+    {
+        "id": "ed8d07caadba0cec",
+        "type": "inject",
+        "z": "3cb31a1b4ffd4699",
+        "name": "Weekdays @ 8am",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "00 08 * * *",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 190,
+        "y": 260,
+        "wires": [
+            [
+                "c7d265ebc4af1a7b"
+            ]
+        ]
+    },
+    {
+        "id": "0cb4fe5da2207212",
+        "type": "inject",
+        "z": "3cb31a1b4ffd4699",
+        "name": "Weekends @ 10am",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "00 08 * * *",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 180,
+        "y": 360,
+        "wires": [
+            [
+                "c7d265ebc4af1a7b"
+            ]
+        ]
+    },
+    {
+        "id": "c7d265ebc4af1a7b",
+        "type": "link out",
+        "z": "3cb31a1b4ffd4699",
+        "name": "Turn off office AC",
+        "mode": "link",
+        "links": [
+            "350c4648b23a13cd"
+        ],
+        "x": 460,
+        "y": 260,
+        "wires": [],
+        "l": true
+    },
+    {
+        "id": "052d825486e39977",
+        "type": "inject",
+        "z": "3cb31a1b4ffd4699",
+        "name": "Daily @ 2:30pm",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "30 14 * * *",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 180,
+        "y": 480,
+        "wires": [
+            [
+                "5fcbbdc7c9501138"
+            ]
+        ]
+    },
+    {
+        "id": "5fcbbdc7c9501138",
+        "type": "link out",
+        "z": "3cb31a1b4ffd4699",
+        "name": "I'm cutting you off",
+        "mode": "link",
+        "links": [
+            "b4408f80ae9b682f"
+        ],
+        "x": 460,
+        "y": 480,
+        "wires": [],
+        "l": true
+    },
+    {
+        "id": "5454e09fe12b1522",
+        "type": "http in",
+        "z": "f5e378d207b23b4d",
+        "g": "6b18e5e5772d8b72",
+        "name": "",
+        "url": "/alex-dnd",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 200,
+        "y": 200,
+        "wires": [
+            [
+                "c5ca8a9bf5c8fe38"
+            ]
+        ]
+    },
+    {
+        "id": "0f4fefce834c6b6a",
+        "type": "template",
+        "z": "f5e378d207b23b4d",
+        "g": "6b18e5e5772d8b72",
+        "name": "DND Mode",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "html",
+        "syntax": "mustache",
+        "template": "<!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n    <meta http-equiv=\"refresh\" content=\"5\">\n    <title>Do not disturb</title>\n    <style>\n        :root {\n            --bg: #b30000;\n            --text: #ff4040;\n        }\n\n        html,\n        body {\n            height: 100%;\n            margin: 0;\n        }\n\n        body {\n            display: flex;\n            flex-direction: column;\n            justify-content: center;\n            align-items: center;\n            background: var(--bg);\n            font-family: system-ui, sans-serif;\n            text-align: center;\n        }\n\n        .icon {\n            font-size: clamp(64px, 15vw, 160px);\n            margin-bottom: 20px;\n            text-shadow:\n            0 1px 0 rgba(0, 0, 0, 0.25),\n            0 8px 18px rgba(0, 0, 0, 0.4);\n        }\n\n        h1 {\n            margin: 0;\n            font-weight: 800;\n            color: var(--text);\n            font-size: clamp(42px, 8vw, 120px);\n            text-shadow:\n                0 1px 0 rgba(0, 0, 0, 0.25),\n                0 8px 18px rgba(0, 0, 0, 0.4);\n        }\n    </style>\n</head>\n\n<body>\n    <div class=\"icon\" role=\"img\" aria-label=\"Warning\">⛔</div>\n    <h1>Do not disturb</h1>\n</body>\n\n</html>",
+        "output": "str",
+        "x": 830,
+        "y": 180,
+        "wires": [
+            [
+                "34c5a7635e934193"
+            ]
+        ]
+    },
+    {
+        "id": "fca935a60e2eb6bd",
+        "type": "template",
+        "z": "f5e378d207b23b4d",
+        "g": "6b18e5e5772d8b72",
+        "name": "Available Mode",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "html",
+        "syntax": "mustache",
+        "template": "<!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n    <meta http-equiv=\"refresh\" content=\"5\">\n    <title>Alex is free</title>\n    <style>\n        :root {\n            --bg: #000;\n            --text: #555;\n            /* grey, low contrast */\n        }\n\n        html,\n        body {\n            height: 100%;\n            margin: 0;\n        }\n\n        body {\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            background: var(--bg);\n            font-family: system-ui, sans-serif;\n            text-align: center;\n        }\n\n        h1 {\n            margin: 0;\n            font-weight: 600;\n            color: var(--text);\n            font-size: clamp(36px, 8vw, 100px);\n        }\n    </style>\n</head>\n\n<body>\n    <h1>Alex is free</h1>\n</body>\n\n</html>",
+        "output": "str",
+        "x": 820,
+        "y": 240,
+        "wires": [
+            [
+                "34c5a7635e934193"
+            ]
+        ]
+    },
+    {
+        "id": "c5ca8a9bf5c8fe38",
+        "type": "api-current-state",
+        "z": "f5e378d207b23b4d",
+        "g": "6b18e5e5772d8b72",
+        "name": "",
+        "server": "687c1d62e6a236d7",
+        "version": 3,
+        "outputs": 2,
+        "halt_if": "on",
+        "halt_if_type": "str",
+        "halt_if_compare": "is",
+        "entity_id": "input_boolean.alex_dnd",
+        "state_type": "str",
+        "blockInputOverrides": true,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entity"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 510,
+        "y": 200,
+        "wires": [
+            [
+                "0f4fefce834c6b6a"
+            ],
+            [
+                "fca935a60e2eb6bd"
+            ]
+        ]
+    },
+    {
+        "id": "34c5a7635e934193",
+        "type": "http response",
+        "z": "f5e378d207b23b4d",
+        "g": "6b18e5e5772d8b72",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 1030,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "cfc0e7b714cb729e",
+        "type": "server-state-changed",
+        "z": "f5e378d207b23b4d",
+        "name": "Alex Mac Mic Open",
+        "server": "687c1d62e6a236d7",
+        "version": 6,
+        "outputs": 2,
+        "exposeAsEntityConfig": "",
+        "entities": {
+            "entity": [
+                "sensor.foxy_mac_active_audio_input"
+            ],
+            "substring": [],
+            "regex": []
+        },
+        "outputInitially": false,
+        "stateType": "str",
+        "ifState": "MacBook Pro Microphone",
+        "ifStateType": "str",
+        "ifStateOperator": "is",
+        "outputOnlyOnStateChange": true,
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "ignorePrevStateNull": false,
+        "ignorePrevStateUnknown": false,
+        "ignorePrevStateUnavailable": false,
+        "ignoreCurrentStateUnknown": false,
+        "ignoreCurrentStateUnavailable": false,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 210,
+        "y": 620,
+        "wires": [
+            [
+                "c07782b60963a953"
+            ],
+            [
+                "653f5c10f4991529"
+            ]
+        ]
+    },
+    {
+        "id": "c07782b60963a953",
+        "type": "api-call-service",
+        "z": "f5e378d207b23b4d",
+        "name": "Set DND On",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "input_boolean.turn_on",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "input_boolean.alex_dnd"
+        ],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "input_boolean",
+        "service": "turn_on",
+        "x": 510,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "653f5c10f4991529",
+        "type": "api-call-service",
+        "z": "f5e378d207b23b4d",
+        "name": "Set DND Off",
+        "server": "687c1d62e6a236d7",
+        "version": 7,
+        "debugenabled": false,
+        "action": "input_boolean.turn_off",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "input_boolean.alex_dnd"
+        ],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "input_boolean",
+        "service": "turn_off",
+        "x": 510,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "aae1ead9a88e9d02",
+        "type": "subflow:dfca8c6d6d5b85e7",
+        "z": "f5e378d207b23b4d",
+        "g": "6b18e5e5772d8b72",
+        "name": "",
+        "x": 210,
+        "y": 280,
+        "wires": []
+    }
+]
